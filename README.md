@@ -1,7 +1,7 @@
 # Hello, I'm Kevin Sheeran 👋
 
 ## About Me
-I am a Blockchain Developer(Solana, SUI, Aptos, Evm-based) & Backend Developer with a passion in open source projects and Web3 development, currently working in DeFi.
+I’m an AI Engineer and indie developer focused on building intelligent, practical products from idea to launch. I work across AI, software engineering, and product design—experimenting with new technologies and turning them into useful, polished experiences.
 
 ## Skills
 - **Languages**: Rust, Golang, Java, Typescript
