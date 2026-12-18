@@ -1,10 +1,10 @@
 # Hello, I'm Kevin Sheeran 👋
 
 ## About Me
-I’m an AI Engineer and indie developer focused on building intelligent, practical products from idea to launch. I work across AI, software engineering, and product design—experimenting with new technologies and turning them into useful, polished experiences.
+I’m an Rust Engineer focus on wallet and blockchain.
 
 ## Skills
-- **Languages**: Rust, Golang, Java, Typescript, Python
+- **Languages**: Rust
 - **Smart Contract Language**: Solidity, Move
 - **Frameworks**: Axum, Tokio, SeaORM, Diesel, Alloy, Jsonrpsee, Actix, Sqlx, Beego, Gin, Gorm, Heimdall, rpcx, gRPC-Go, Spring MVC, Spring Cloud
 - **Databases**: Mysql, PostgreSQL, Oracle, Redis, MongoDB
